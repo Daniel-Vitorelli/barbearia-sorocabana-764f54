@@ -1,2 +1,3 @@
-# barbearia-sorocabana-764f54
-Barbearia em Parque São Bento, Sorocaba - site oficial
+# Barbearia Sorocabana
+
+Site gerado com dados publicos do Google Maps.
